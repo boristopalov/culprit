@@ -1,0 +1,16 @@
+[package]
+name = "culprit-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+libc.workspace = true
+memmap2 = "0.9"
+rusqlite = { version = "0.37", features = ["bundled"] }
+rustc-hash = "2"
+serde = { version = "1", features = ["derive"] }
+
+[[example]]
+name = "bench"

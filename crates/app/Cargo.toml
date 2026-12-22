@@ -1,0 +1,12 @@
+[package]
+name = "culprit-app"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+culprit-core.workspace = true
+gpui = { version = "0.3", default-features = false, features = ["font-kit"] }
+# runtime_shaders: builds without Xcode's separately downloaded Metal toolchain.
+gpui_platform = { version = "0.3", default-features = false, features = ["font-kit", "runtime_shaders", "x11"] }
